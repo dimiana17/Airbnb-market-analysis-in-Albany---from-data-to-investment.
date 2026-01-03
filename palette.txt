@@ -1,0 +1,6 @@
+#F7F7F7bg color
+#FFFFFF cbg color
+#D21863 nibity
+#F7575C orange
+#222222 text color
+#6A6A6A text color2
